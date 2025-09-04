@@ -1,15 +1,78 @@
 <!DOCTYPE html>
-<html>
+<html data-theme="light">
   <head>
     <meta charset="utf-8" />
-    <title>eikon parcel starter</title>
+    <title>Atlas Divin</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="scss/main.scss" />
   </head>
   <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+    <header class="l-header">
+      <div class="header-logo">ATLAS DIVIN</div>
+      <div class="header-nav">
+        <a>Mes favoris</a>
+        <a>Dieu du jour</a>
+        <a>Dieux populaires</a>
+        <a>
+          <button type="button" id="dark-mode-btn" class="header-dark-mode-btn">
+            Passer au dark mode
+          </button>
+          <button
+            type="button"
+            id="light-mode-btn"
+            class="header-light-mode-btn"
+          >
+            Passer au light mode
+          </button>
+        </a>
+      </div>
+    </header>
+
+    <main class="l-main">
+      <div class="container">
+        <div class="row">
+          <div class="col-3"></div>
+          <div class="col-9">
+            Voir les dieux des panthéon
+            <article class="daily-highlight">
+              <h3 class="daily-highlight-title">Dieu du jour</h3>
+            </article>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-3">popular-categories</div>
+          <div class="popular-categories-list">
+            <a href="">Panthéon Grec</a>
+            <a href="">x</a>
+            <a href="">x</a>
+            <a href="">x</a>
+          </div>
+          <div class="col-9">
+            <section class="card"></section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="l-footer">
+      <div class="footer-top-section">
+        <div class="footer-nav">
+          <a>Mes Favoris</a>
+          <a>Dieu du jour</a>
+          <a>Dieux populaires</a>
+          <a>Politique de confidentialité</a>
+        </div>
+        <div class="footer-socials">
+          <img src="img/icons/youtube.svg" alt="" />
+          <img src="img/icons/facebook.svg" alt="" />
+          <img src="img/icons/instagram.svg" alt="" />
+        </div>
+      </div>
+      <div class="footer-copyright">
+        <p>Atlas Divin @ 2025. Tous droits réservés</p>
+      </div>
+    </footer>
 
     <script src="js/main.js" type="module"></script>
   </body>
