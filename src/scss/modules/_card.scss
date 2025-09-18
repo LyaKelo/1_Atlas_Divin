@@ -1,14 +1,24 @@
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20;
+}
+
 .card {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   border-radius: 8px;
   color: var(--grey);
-  border: 2px solid var(--blue);
   background: var(--Background, #fff);
 }
+.blue-cards {
+  border: 2px solid var(--blue);
+}
 .card-info {
+  position: relative;
   display: flex;
   padding: 12px;
   flex-direction: column;
@@ -17,12 +27,41 @@
   gap: 10px;
   align-self: stretch;
 }
+.card-image {
+  border-radius: 6px 6px 0 0;
+  width: 100%;
+}
+.card-save-icon {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+}
+
+.card-title {
+  font-family: "Caesar Dressing";
+  font-size: 20px;
+  display: flex;
+  padding: 8px 12px;
+  align-items: flex-start;
+  position: absolute;
+  left: 0;
+  bottom: 75;
+  background-color: #fff;
+}
+.card-title-blue {
+  color: var(--blue);
+}
+
 .card-category {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
   gap: 12px;
   align-self: stretch;
+  font-size: 20px;
+  font-weight: 400;
+}
+.card-description {
 }
 
 @media (max-width: 576px) {
