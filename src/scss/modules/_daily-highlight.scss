@@ -6,15 +6,15 @@
   align-items: flex-start;
   gap: 24px;
   border-radius: 8px;
-  border: 2px solid var(--Text-main, #515050);
+  border: 2px solid var(--dark-grey, #515050);
   margin-bottom: 40px;
-  color: var(--Text-main, #515050);
+  color: var(--dark-grey, #515050);
 
   font-size: 20px;
 }
 
 .daily-highlight-title {
-  color: var(--Text-main, #515050);
+  color: var(--dark-grey, #515050);
   font-family: "Caesar Dressing";
   font-size: 40px;
   font-style: normal;
@@ -24,7 +24,7 @@
 }
 
 .daily-highlight-subtitle {
-  color: var(--Text-main, #515050);
+  color: var(--dark-grey, #515050);
   font-family: "Bubbler One";
   font-size: 20px;
   font-style: normal;
@@ -33,7 +33,7 @@
 }
 
 .daily-highlight-name {
-  color: var(--Text-main, #515050);
+  color: var(--dark-grey, #515050);
   font-family: "Caesar Dressing";
   font-size: 16px;
   font-style: normal;

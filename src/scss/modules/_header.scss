@@ -1,8 +1,56 @@
 .header-logo {
-  color: var(--Text-secondary, #000);
+  color: var(--black, #000);
   font-family: "Caesar Dressing";
   font-size: 40px;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
+}
+
+.header-burger {
+  display: flex;
+  justify-content: end;
+  opacity: 0;
+}
+
+.header-burger-icon {
+  position: fixed;
+}
+
+.header-burger-menu {
+  width: 100%;
+  position: fixed;
+  display: inline-flex;
+  padding: 20px 12px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  border-top: 1px solid var(--black, #000);
+  background: var(--light-grey, #696a6c);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  top: 85;
+  padding-bottom: 60px;
+  left: 0;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.header-burger-menu.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (max-width: 576px) {
+  .header-nav-links {
+    display: none;
+  }
+  .header-burger {
+    opacity: 100;
+  }
+  button {
+    position: fixed;
+    right: 450;
+    top: 200;
+  }
 }

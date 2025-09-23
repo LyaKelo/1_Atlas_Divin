@@ -10,10 +10,23 @@
     <header class="l-header">
       <div class="header-logo">ATLAS DIVIN</div>
       <div class="header-nav">
+        <div class="header-nav-links">
         <a>Mes favoris</a>
         <a>Dieu du jour</a>
         <a>Dieux populaires</a>
         <a>
+        </div>
+          <div class="header-burger">
+            <img class="header-burger-icon" src="img/icons/burger.svg" alt="" />
+
+            <div class="header-burger-menu">
+              <a>Mes favoris</a>
+              <a>Dieu du jour</a>
+              <a>Dieux populaires</a>
+            </div>
+          </div>
+
+
           <button type="button" id="dark-mode-btn" class="header-dark-mode-btn">
             Passer au dark mode
           </button>
@@ -31,8 +44,7 @@
     <main class="l-main">
       <div class="container">
         <div class="row">
-          <div class="col-3 col-sm-0"></div>
-          <div class="col-12 col-sm-9">
+          <div class="offset-0 col-12 offset-sm-3 col-sm-9">
             <p class="daily-highlight-title">Voir les dieux des panthéon</p>
             <article class="daily-highlight">
               <p class="daily-highlight-name">Dieu du jour</p>
@@ -58,7 +70,7 @@
 
         <div class="row">
           <div class="popular-categories">
-            <div class="col-sm-3 col-12">
+            <div class="col-12">
               <p class="popular-categories-title">Panthéons populaires</p>
 
               <div class="popular-categories-list">
@@ -89,10 +101,14 @@
               </div>
             </div>
           </div>
-          <div class="col-sm-3 offset-0 col-12">
-            <section class="cards">
-              <extends src="_cards.html"></extends>
-            </section>
+          <div class="container">
+            <div class="row">
+          
+                <section class="cards offset-sm-3 col-12">
+                  <extends src="_cards.html"></extends>
+                </section>
+          
+            </div>
           </div>
         </div>
       </div>

@@ -12,23 +12,39 @@ img,
 video {
   display: block;
 }
-
 html {
-  html {
-    --color-bg: #bcbfc3;
-    --color-text-main: #515050;
-    --color-text-secondary: #000000;
-  }
+  --white-pure: #ffffff;
+  --white: #f7f6f6;
+  --light-grey: #bcbfc3;
+  --dark-grey: #515050;
+  --black: #000000;
+  --blue: #279ef8;
+  --yellow: #f8af27;
+  --green: #12965d;
+  --red: #f82727;
 }
 
 html[data-theme="dark"] {
-  --color-bg: #696a6c;
-  --color-text-main: #f7f6f6;
-  --color-text-secondary: #ffffff;
+  --white-pure: #515050;
+  --white: #515050;
+  --light-grey: #696a6c;
+  --dark-grey: #f7f6f6;
+  --black: #f7f6f6;
+  --blue: #a3d7ff;
+  --yellow: #f7f43e;
+  --green: #76e5b5;
+  --red: #f8a7a7;
+}
+html[data-theme="light"] #light-mode-btn {
+  display: none;
+}
+html[data-theme="dark"] #dark-mode-btn {
+  display: none;
 }
 
 body {
   font-family: "Bubbler One";
+  background: var(--white);
 }
 
 :root {
@@ -40,10 +56,4 @@ body {
   --light-green: #76e5b5;
   --red: #f82727;
   --light-red: #f8a7a7;
-
-  --text-white: #f7f6f6;
-  --grey: #696a6c;
-  --light-grey: #bcbfc3;
-  --dark-grey: #515050;
-  --black: #000000;
 }

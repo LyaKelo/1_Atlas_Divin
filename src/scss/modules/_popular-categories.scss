@@ -1,13 +1,16 @@
 .popular-categories {
   display: flex;
-  width: 305px;
+  width: 100%;
   flex-direction: column;
   align-items: flex-start;
   gap: 40px;
-  position: sticky;
+  position: absolute;
+  scroll-behavior: unset;
+  align-self: stretch;
+  z-index: 1000;
 }
 .popular-categories-title {
-  color: var(--grey);
+  color: var(--dark-grey);
   font-size: 24px;
   font-style: normal;
   font-weight: 400;
@@ -20,7 +23,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 16px;
+  gap: 20px;
   align-self: stretch;
 }
 
@@ -28,8 +31,8 @@
   display: flex;
   padding: 12px 8px;
   align-items: center;
-  gap: 70px;
   align-self: stretch;
+  justify-content: space-between;
   border-radius: 8px;
   text-decoration: none;
   font-family: "Caesar Dressing";
@@ -37,6 +40,7 @@
   font-style: normal;
   font-weight: 400;
   line-height: normal;
+  width: 100%;
 }
 .popular-categories-list-element img {
   display: flex;
@@ -45,19 +49,19 @@
 
 .popular-categories-list-element-1 {
   background: var(--blue);
-  color: white;
+  color: var(--white);
 }
 .popular-categories-list-element-2 {
   background: var(--yellow);
-  color: white;
+  color: var(--white);
 }
 .popular-categories-list-element-3 {
   background: var(--green);
-  color: white;
+  color: var(--white);
 }
 .popular-categories-list-element-4 {
   background: var(--red);
-  color: white;
+  color: var(--white);
 }
 
 @media (max-width: 576px) {
@@ -66,12 +70,13 @@
     justify-content: center;
     width: max-width;
     margin-bottom: 40px;
+    position: relative;
   }
   .popular-categories-list {
     display: flex;
+    width: 100%;
     flex-direction: column;
     align-items: flex-start;
-    gap: 32px;
     align-self: stretch;
   }
   .popular-categories-list-element {
