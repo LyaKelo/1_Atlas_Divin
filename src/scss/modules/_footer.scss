@@ -16,6 +16,11 @@
   gap: 12px;
 }
 
+.footer-copyright {
+  display: flex;
+  justify-content: center;
+}
+
 @media (max-width: 576px) {
   .footer-top-section {
     display: flex;

@@ -29,16 +29,29 @@
   background: var(--light-grey, #696a6c);
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
   top: 85;
-  padding-bottom: 60px;
+  padding-bottom: 5px;
   left: 0;
+  color: var(--dark-grey, #696a6c);
 
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.3s;
 }
+
 .header-burger-menu.is-active {
   opacity: 1;
   pointer-events: auto;
+}
+
+.header-nav {
+  display: flex;
+  gap: 32px;
+}
+
+.header-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
 @media (max-width: 576px) {
@@ -48,9 +61,17 @@
   .header-burger {
     opacity: 100;
   }
-  button {
-    position: fixed;
-    right: 450;
-    top: 200;
+
+  .header-dark-mode-btn-2 {
+    display: block;
+  }
+  .header-light-mode-btn-2 {
+    display: block;
+  }
+  .header-dark-mode-btn {
+    display: none;
+  }
+  .header-light-mode-btn {
+    display: none;
   }
 }

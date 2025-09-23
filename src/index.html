@@ -11,33 +11,40 @@
       <div class="header-logo">ATLAS DIVIN</div>
       <div class="header-nav">
         <div class="header-nav-links">
-        <a>Mes favoris</a>
-        <a>Dieu du jour</a>
-        <a>Dieux populaires</a>
-        <a>
+          <a>Mes favoris</a>
+          <a>Dieu du jour</a>
+          <a>Dieux populaires</a>
         </div>
-          <div class="header-burger">
-            <img class="header-burger-icon" src="img/icons/burger.svg" alt="" />
+        <div class="header-burger">
+          <img class="header-burger-icon" src="img/icons/burger.svg" alt="" />
 
-            <div class="header-burger-menu">
-              <a>Mes favoris</a>
-              <a>Dieu du jour</a>
-              <a>Dieux populaires</a>
-            </div>
+          <div class="header-burger-menu">
+            <a>Mes favoris</a>
+            <a>Dieu du jour</a>
+            <a>Dieux populaires</a>
+            <button
+              type="button"
+              id="dark-mode-btn-2"
+              class="header-dark-mode-btn-2"
+            >
+              <img src="img/icons/moon.svg" alt="" />
+            </button>
+            <button
+              type="button"
+              id="light-mode-btn-2"
+              class="header-light-mode-btn-2"
+            >
+              <img src="img/icons/sun-high.svg" alt="" />
+            </button>
           </div>
+        </div>
 
-
-          <button type="button" id="dark-mode-btn" class="header-dark-mode-btn">
-            Passer au dark mode
-          </button>
-          <button
-            type="button"
-            id="light-mode-btn"
-            class="header-light-mode-btn"
-          >
-            Passer au light mode
-          </button>
-        </a>
+        <button type="button" id="dark-mode-btn" class="header-dark-mode-btn">
+          <img src="img/icons/moon.svg" alt="" />
+        </button>
+        <button type="button" id="light-mode-btn" class="header-light-mode-btn">
+          <img src="img/icons/sun-high.svg" alt="" />
+        </button>
       </div>
     </header>
 
@@ -103,11 +110,9 @@
           </div>
           <div class="container">
             <div class="row">
-          
-                <section class="cards offset-sm-3 col-12">
-                  <extends src="_cards.html"></extends>
-                </section>
-          
+              <section class="cards offset-sm-3 col-12">
+                <extends src="_cards.html"></extends>
+              </section>
             </div>
           </div>
         </div>

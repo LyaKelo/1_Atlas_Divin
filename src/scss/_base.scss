@@ -41,6 +41,12 @@ html[data-theme="light"] #light-mode-btn {
 html[data-theme="dark"] #dark-mode-btn {
   display: none;
 }
+html[data-theme="light"] #light-mode-btn-2 {
+  display: none;
+}
+html[data-theme="dark"] #dark-mode-btn-2 {
+  display: none;
+}
 
 body {
   font-family: "Bubbler One";

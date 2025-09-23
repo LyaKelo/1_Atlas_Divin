@@ -5,8 +5,9 @@
   align-items: center;
   align-self: stretch;
   background: var(--light-grey);
-  width: max-width;
+  width: 100%;
   margin-bottom: 40px;
+  z-index: 3;
 }
 .l-main {
   display: flex;
@@ -33,10 +34,12 @@
     height: 89px;
     padding: 20px 12px;
     margin-bottom: 20px;
+    position: fixed;
   }
   .l-main {
     padding: 0 12px;
     gap: 20px;
+    padding-top: 110px;
   }
   .l-footer {
     width: 393px;
