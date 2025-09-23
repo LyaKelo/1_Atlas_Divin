@@ -18,7 +18,10 @@
 
 .footer-copyright {
   display: flex;
+  width: 100%;
   justify-content: center;
+  padding-top: 40px;
+  border-top: 1px solid var(--black);
 }
 
 @media (max-width: 576px) {

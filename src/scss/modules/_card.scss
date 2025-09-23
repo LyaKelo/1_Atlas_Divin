@@ -13,10 +13,19 @@
   align-items: center;
   border-radius: 8px;
   color: var(--grey);
-  background: var(--white, #fff);
+  background: var(--white-pure, #fff);
 }
 .blue-cards {
   border: 2px solid var(--blue);
+}
+.red-cards {
+  border: 2px solid var(--red);
+}
+.green-cards {
+  border: 2px solid var(--green);
+}
+.yellow-cards {
+  border: 2px solid var(--yellow);
 }
 .card-info {
   position: relative;
@@ -47,10 +56,19 @@
   position: absolute;
   left: 0;
   bottom: 75;
-  background-color: var(--white);
+  background-color: var(--white-pure);
 }
 .card-title-blue {
   color: var(--blue);
+}
+.card-title-red {
+  color: var(--red);
+}
+.card-title-yellow {
+  color: var(--yellow);
+}
+.card-title-green {
+  color: var(--green);
 }
 
 .card-category {
